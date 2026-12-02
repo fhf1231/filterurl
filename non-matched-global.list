@@ -1,0 +1,3 @@
+# Quantumult X Non-Matched Hosts Catch-All
+# 挂载在 [filter_remote] 中 mainland-max.list 正下方，用于跳过落入 FINAL 前的本地 DNS 查询
+HOST-KEYWORD, ., Global
