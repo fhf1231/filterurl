@@ -1,6 +1,11 @@
-# 阿里/腾讯海外注册 Anycast 裸 IP 直连兜底（上传至 GitHub fhf1231/filterurl 后在 [filter_remote] 开启）
+# 阿里/腾讯海外注册 Anycast 及淘宝 AMDC 裸 IP 直连兜底（上传至 GitHub fhf1231/filterurl 后在 [filter_remote] 开启）
 # 仅放于 overseas.list 之后、FILTER_LAN 之前，避免触发海外域名本地 DNS 解析
 IP-CIDR, 47.88.0.0/14, China
+IP-CIDR, 47.246.0.0/16, China
+IP-CIDR, 47.251.0.0/16, China
+IP-CIDR, 139.95.0.0/16, China
+IP-CIDR, 140.205.0.0/16, China
 IP-CIDR, 155.102.0.0/16, China
 IP-CIDR, 163.181.0.0/16, China
+IP-CIDR, 223.109.0.0/16, China
 IP-CIDR, 43.128.0.0/10, China
